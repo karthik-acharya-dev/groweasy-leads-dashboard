@@ -1,0 +1,397 @@
+﻿Frontend Developer Assignment– GrowEasy
+Position: Frontend Developer
+Company: GrowEasySalary: ₹40,000 – ₹50,000 per monthOpen Positions: 1Mode: WFHExperience Required: Minimum 1 year (Mandatory)Freshers are not eligibleJoining: Immediate
+Required Skills
+We are looking for a frontend developer with strong fundamentals and practical experience in building scalable applications.
+Technical Requirements
+JavaScript
+React.js
+Next.js
+Tailwind CSS
+Git & Version Control
+Responsive Design
+Performance & SEO Knowledge
+Strong understanding of:
+Technical SEO
+CLS (Cumulative Layout Shift)
+FCP (First Contentful Paint)
+LCP (Largest Contentful Paint)
+Load optimization
+Bundle/size optimization
+Image optimization
+Additional Requirements
+Ability to build beautiful, scalable UI components for enterprise-level applications
+Strong understanding of HTTP APIs
+Comfortable using Chrome DevTools for debugging and performance analysis
+
+Shortlisting Criteria
+If your profile matches the requirements above, please complete the assignment below and submit it for shortlisting. Deadline: 24 May, 2026
+Submission Instructions
+Complete the assignment
+Host the code on GitHub
+Share the GitHub repository URL along with your resume
+Send to: 📧 varun@groweasy.ai CC: tej@groweasy.ai
+Important: Any AI-generated code will result in immediate rejection without further communication.
+
+Evaluation Criteria
+We will assess your submission based on:
+Scalable & beautiful layouts
+API integration quality
+Modular architecture
+Readable and maintainable code
+
+Assignment Details
+You are required to replicate the “Manage Leads” page for GrowEasy using the provided screenshots and sample API data.
+Functional Requirements
+1. Sidebar Navigation
+Create the left navigation bar exactly as shown in the screenshot.
+2. Organization Selector
+Add an organization selector dropdown as per the design.
+3. Leads Table
+Display all leads in a table view using the provided API data.
+4. Lead Details Panel
+Show lead details in a side panel upon selection.
+5. Search Functionality
+Implement frontend-only search functionality.
+
+Assets Provided
+Screenshots: Reference design for the “Manage Leads” page
+Sample API Data: To populate the leads module
+
+Note: Focus on writing clean, reusable, scalable components while maintaining close visual accuracy to the provided design. Performance optimization and responsive behavior will be considered during evaluation.
+
+Screenshots
+
+https://drive.google.com/drive/folders/1SNBolRyGUrWdC4KLw3gZIIKMO1LNWkoQ?usp=sharing
+
+
+
+
+
+
+
+
+
+
+
+
+
+Sample APIs
+
+
+/api/users/organisations
+
+{
+    "data": [
+        {
+            "id": "Sb9JUEJHd7ZjmhYLYBrh",
+            "owner_uid": "uybOXAPhh1NFtuUSExurEaZxBh92",
+            "created_at": {
+                "_seconds": 1773291944,
+                "_nanoseconds": 967000000
+            },
+            "updated_at": {
+                "_seconds": 1773291944,
+                "_nanoseconds": 967000000
+            },
+            "slug": "acme-corp",
+            "is_active": true,
+            "name": "Test Corp",
+            "role": "owner"
+        },
+        {
+            "id": "ZqxylZwSJdq4u08LwZbV",
+            "name": "GrowEasy AI",
+            "slug": "groweasy-ai-ZqxylZwSJdq4u08LwZbV",
+            "owner_uid": "uybOXAPhh1NFtuUSExurEaZxBh92",
+            "is_active": true,
+            "created_at": {
+                "_seconds": 1775192080,
+                "_nanoseconds": 291000000
+            },
+            "updated_at": {
+                "_seconds": 1775192080,
+                "_nanoseconds": 291000000
+            },
+            "role": "owner"
+        },
+        {
+            "id": "mUvc2OtNbJ9bo1K2hyVu",
+            "slug": "designeasy-ai-mUvc2OtNbJ9bo1K2hyVu",
+            "owner_uid": "uybOXAPhh1NFtuUSExurEaZxBh92",
+            "is_active": true,
+            "created_at": {
+                "_seconds": 1773649278,
+                "_nanoseconds": 678000000
+            },
+            "updated_at": {
+                "_seconds": 1773649278,
+                "_nanoseconds": 678000000
+            },
+            "name": "VK Test",
+            "role": "owner"
+        },
+        {
+            "id": "nkOUqTl7Cwrq7mJnkMSg",
+            "name": "Sales AI",
+            "slug": "sales-ai-nkOUqTl7Cwrq7mJnkMSg",
+            "owner_uid": "uybOXAPhh1NFtuUSExurEaZxBh92",
+            "is_active": true,
+            "created_at": {
+                "_seconds": 1778567765,
+                "_nanoseconds": 339000000
+            },
+            "updated_at": {
+                "_seconds": 1778567765,
+                "_nanoseconds": 339000000
+            },
+            "role": "owner"
+        }
+    ]
+}
+
+
+
+/api/org/leads?limit=20&created_from=2026-04-19T00:00:00.000Z&created_to=2026-05-18T23:59:59.999Z&status=null
+
+
+{
+    "data": [
+        {
+            "org_id": "ZqxylZwSJdq4u08LwZbV",
+            "source": {
+                "type": "WEBSITE"
+            },
+            "name": "Ayan Shah",
+            "first_name": "Ayan",
+            "last_name": "Shah",
+            "email": "ayanshah10@gmail.com",
+            "mobile": "+917071077777",
+            "country_code": "+91",
+            "mobile_without_country_code": "7071077777",
+            "company": "Cartoon md",
+            "location": {},
+            "custom_fields": {
+                "acquisition_source": "web"
+            },
+            "created_at": {
+                "_seconds": 1779139073,
+                "_nanoseconds": 350000000
+            },
+            "updated_at": {
+                "_seconds": 1779139073,
+                "_nanoseconds": 350000000
+            },
+            "id": "Uq4PkdHh5d5NjLhxyvS5",
+            "owner_uid": "HZnjtnP2t7OtBOorXx2gLyTzLBy2",
+            "crm": {
+                "status": null,
+                "last_contacted_at": {
+                    "_seconds": 1779139075,
+                    "_nanoseconds": 415000000
+                }
+            }
+        },
+        {
+            "org_id": "ZqxylZwSJdq4u08LwZbV",
+            "source": {
+                "type": "WEBSITE"
+            },
+            "name": "Mohd Zaid",
+            "first_name": "Mohd",
+            "last_name": "Zaid",
+            "email": "mohdzaid70118@gmail.com",
+            "mobile": "+917011888888",
+            "country_code": "+91",
+            "mobile_without_country_code": "7011888888",
+            "company": "Video ",
+            "location": {},
+            "custom_fields": {
+                "acquisition_source": "web"
+            },
+            "created_at": {
+                "_seconds": 1779130933,
+                "_nanoseconds": 451000000
+            },
+            "updated_at": {
+                "_seconds": 1779130933,
+                "_nanoseconds": 451000000
+            },
+            "id": "sORaB0SUbUJIBjZxndDa",
+            "owner_uid": "WabJSip2olfBLRcWYOgVaFeaMeo1",
+            "crm": {
+                "status": null,
+                "last_contacted_at": {
+                    "_seconds": 1779130935,
+                    "_nanoseconds": 197000000
+                }
+            }
+        },
+        {
+            "org_id": "ZqxylZwSJdq4u08LwZbV",
+            "source": {
+                "type": "WEBHOOK"
+            },
+            "name": "arushi 22013",
+            "first_name": "arushi",
+            "last_name": "22mba013",
+            "email": "arushi22013@ncuindia.edu",
+            "mobile": "+9100",
+            "company": "Nazztec",
+            "location": {},
+            "custom_fields": {
+                "acquisition_source": "web"
+            },
+            "created_at": {
+                "_seconds": 1779118654,
+                "_nanoseconds": 980000000
+            },
+            "updated_at": {
+                "_seconds": 1779118654,
+                "_nanoseconds": 980000000
+            },
+            "crm": {
+                "status": null
+            },
+            "id": "pbDpswyMvawh4CDqwxZC",
+            "owner_uid": "HZnjtnP2t7OtBOorXx2gLyTzLBy2"
+        },
+    ],
+    "last_cursor_id": "el7KABqhrc5JDVCbfn6y"
+}
+
+
+/api/org/leads/sORaB0SUbUJIBjZxndDa
+
+{
+    "data": {
+        "lead": {
+            "org_id": "ZqxylZwSJdq4u08LwZbV",
+            "source": {
+                "type": "WEBSITE"
+            },
+            "name": "Mohd Zaid",
+            "first_name": "Mohd",
+            "last_name": "Zaid",
+            "email": "mohdzaid735@gmail.com",
+            "mobile": "+917011877777",
+            "country_code": "+91",
+            "mobile_without_country_code": "7011877777",
+            "company": "Video ",
+            "location": {},
+            "custom_fields": {
+                "acquisition_source": "web"
+            },
+            "created_at": {
+                "_seconds": 1779130933,
+                "_nanoseconds": 451000000
+            },
+            "id": "sORaB0SUbUJIBjZxndDa",
+            "owner_uid": "WabJSip2olfBLRcWYOgVaFeaMeo1",
+            "updated_at": {
+                "_seconds": 1779168264,
+                "_nanoseconds": 686000000
+            },
+            "crm": {
+                "status": null,
+                "last_call_done_at": {
+                    "_seconds": 1779168264,
+                    "_nanoseconds": 669000000
+                },
+                "last_contacted_at": {
+                    "_seconds": 1779168264,
+                    "_nanoseconds": 740000000
+                }
+            }
+        },
+        "activities": [
+            {
+                "type": "PHONE_CALL",
+                "org_id": "ZqxylZwSJdq4u08LwZbV",
+                "lead_id": "sORaB0SUbUJIBjZxndDa",
+                "title": "Outbound Call Made",
+                "description": "Outbound call initiated by Aiman Shakeel using did 919484958203",
+                "direction": "OUTBOUND",
+                "metadata": {
+                    "call_id": "call_331f0807e51d40f2"
+                },
+                "id": "wFpPW8ck6uTGypMsNwVp",
+                "created_by_uid": null,
+                "created_by_type": "SYSTEM",
+                "created_at": {
+                    "_seconds": 1779168264,
+                    "_nanoseconds": 740000000
+                },
+                "updated_at": {
+                    "_seconds": 1779168264,
+                    "_nanoseconds": 740000000
+                }
+            },
+            {
+                "type": "CUSTOM",
+                "title": "Campaign Created",
+                "description": "New \"Web Development and Design\" campaign created in draft",
+                "metadata": {
+                    "campaign_id": "x41JaT1y9YV7iFcaV61UxNe6X6m2_1779131074269",
+                    "content": "Web Development and Design focuses on building visually appealing, responsive, and user-friendly websites that deliver excellent performance and seamless digital experiences.”"
+                },
+                "id": "7vC45r3UnY6NY6xcnx4d",
+                "org_id": "ZqxylZwSJdq4u08LwZbV",
+                "lead_id": "sORaB0SUbUJIBjZxndDa",
+                "created_by_uid": null,
+                "created_by_type": "SYSTEM",
+                "created_at": {
+                    "_seconds": 1779131074,
+                    "_nanoseconds": 505000000
+                },
+                "updated_at": {
+                    "_seconds": 1779131074,
+                    "_nanoseconds": 505000000
+                }
+            },
+            {
+                "type": "WA_MESSAGE",
+                "direction": "OUTBOUND",
+                "title": "WhatsApp Message Sent",
+                "description": "Initial greeting and introduction sent",
+                "metadata": {
+                    "content": "Hi Mohd Zaid,\nWelcome to GrowEasy!\n\nWe help businesses like yours get leads effortlessly. Can we share a quick demo on how to launch your first campaign?"
+                },
+                "id": "gkDTxmLpdGBV6ONkT5Lg",
+                "org_id": "ZqxylZwSJdq4u08LwZbV",
+                "lead_id": "sORaB0SUbUJIBjZxndDa",
+                "created_by_uid": null,
+                "created_by_type": "SYSTEM",
+                "created_at": {
+                    "_seconds": 1779130935,
+                    "_nanoseconds": 197000000
+                },
+                "updated_at": {
+                    "_seconds": 1779130935,
+                    "_nanoseconds": 197000000
+                }
+            },
+            {
+                "id": "kcmjxmgxjZalYJ4Sh70X",
+                "org_id": "ZqxylZwSJdq4u08LwZbV",
+                "lead_id": "sORaB0SUbUJIBjZxndDa",
+                "type": "NEW_LEAD",
+                "title": "Lead Generated",
+                "description": "New lead captured from website",
+                "created_by_type": "SYSTEM",
+                "created_at": {
+                    "_seconds": 1779130933,
+                    "_nanoseconds": 585000000
+                },
+                "updated_at": {
+                    "_seconds": 1779130933,
+                    "_nanoseconds": 585000000
+                }
+            }
+        ]
+    }
+}
+
+
+
+

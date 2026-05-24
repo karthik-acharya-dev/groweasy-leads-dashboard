@@ -8,8 +8,7 @@
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-sans: var(--font-poppins), sans-serif;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -19,8 +18,47 @@
   }
 }
 
+html, body, button, input, select, textarea {
+  font-family: var(--font-poppins), sans-serif !important;
+}
+
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* 
+  Global custom scrollbar styling to ensure all scrollbars 
+  (including sidebar) render with a solid light blue-gray track, 
+  rounded inset thumb, and no scroll buttons/arrows.
+*/
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-button {
+  display: none !important;
+  width: 0 !important;
+  height: 0 !important;
+}
+
+::-webkit-scrollbar-track {
+  background: #eef2f6 !important; /* Solid light gray-blue track */
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1 !important; /* Inset thumb */
+  border-radius: 9999px !important;
+  border: 2px solid #eef2f6 !important; /* Creates the padding around the thumb */
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8 !important;
+}
+
+/* Firefox scrollbar compatibility */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #cbd5e1 #eef2f6;
 }
