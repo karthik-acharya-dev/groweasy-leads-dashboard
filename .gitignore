@@ -39,3 +39,9 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Assignment and AI reference files
+AGENTS.md
+CLAUDE.md
+docx_requirements.txt
+*.docx
