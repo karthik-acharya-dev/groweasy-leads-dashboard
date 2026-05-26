@@ -4,11 +4,12 @@ import {
   Search, Plus, Filter, MoreVertical, X, Phone, MessageCircle, Mail, Clock,
   Calendar, ExternalLink, Activity, ChevronDown, Check, Users, Target,
   Share2, Printer, ChevronRight, ChevronLeft, Edit3, RotateCcw, CalendarDays, HelpCircle,
-  ChevronUp, User, Eye, Trash2, Tag, BarChart2, Globe, Bot, CheckCircle2, Sparkles, PlusCircle
+  ChevronUp, User, Eye, Trash2, Tag, BarChart2, Globe, Bot, CheckCircle2, Sparkles, PlusCircle, Menu
 } from 'lucide-react';
 import { format } from 'date-fns';
 import FollowUpModal from '../components/FollowUpModal';
 import LeadDetailsPanel from '../components/LeadDetailsPanel';
+import Sidebar from '../components/Sidebar';
 
 export default function ManageLeadsPage() {
   const [leads, setLeads] = useState([]);
@@ -43,6 +44,7 @@ export default function ManageLeadsPage() {
   const [isFollowUpModalOpen, setIsFollowUpModalOpen] = useState(false);
 
   const [visibleCount, setVisibleCount] = useState(11);
+  const [mobileSidebarOpen, setMobileSidebarOpen] = useState(false);
 
   const statusRef = useRef(null);
   const qualityRef = useRef(null);
@@ -272,14 +274,26 @@ export default function ManageLeadsPage() {
 
   return (
     <div className="flex h-screen w-full relative bg-[#f4f6f8] font-sans">
+      <Sidebar mobileOpen={mobileSidebarOpen} onClose={() => setMobileSidebarOpen(false)} />
 
       {/* Main Content Area */}
       <div className="flex-1 flex flex-col h-screen overflow-hidden">
 
         {/* Sticky Top Header */}
         <header className="bg-white border-b border-gray-250/70 px-8 py-5 z-10 shrink-0">
-          <h1 className="text-[22px] font-bold text-gray-900 tracking-tight">Manage Your Leads</h1>
-          <p className="text-[13px] text-gray-500 mt-0.5">Monitor lead status, assign tasks, and close deals faster.</p>
+          <div className="flex items-center gap-3">
+            <button
+              onClick={() => setMobileSidebarOpen(true)}
+              className="md:hidden p-2 border border-gray-200 rounded-xl hover:bg-gray-50 text-gray-500 transition-colors shrink-0"
+              title="Open menu"
+            >
+              <Menu className="w-5 h-5" />
+            </button>
+            <div>
+              <h1 className="text-[22px] font-bold text-gray-900 tracking-tight">Manage Your Leads</h1>
+              <p className="text-[13px] text-gray-500 mt-0.5">Monitor lead status, assign tasks, and close deals faster.</p>
+            </div>
+          </div>
         </header>
 
         {/* Scrollable Core Content */}
@@ -568,7 +582,7 @@ export default function ManageLeadsPage() {
           {/* Performance Overview Cards */}
           <div>
             <h3 className="text-[17px] font-bold text-gray-900 mb-4 tracking-tight">Performance Overview</h3>
-            <div className="grid grid-cols-4 gap-4">
+            <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-4">
 
               <div className="bg-gradient-to-br from-white via-white/50 to-[#eaf4f2] border border-gray-200/40 rounded-3xl p-6 flex flex-col justify-between shadow-sm">
                 <div className="flex items-center justify-between">
@@ -759,14 +773,20 @@ export default function ManageLeadsPage() {
 
             {/* Side Panel Floating Card */}
             {selectedLeadId && leadDetails && (
-              <LeadDetailsPanel 
-                leadDetails={leadDetails}
-                setSelectedLeadId={setSelectedLeadId}
-                summaryExpanded={summaryExpanded}
-                setSummaryExpanded={setSummaryExpanded}
-                setIsFollowUpModalOpen={setIsFollowUpModalOpen}
-                getSourceDisplay={getSourceDisplay}
-              />
+              <>
+                <div 
+                  className="fixed inset-0 bg-black/20 backdrop-blur-[2px] z-40 xl:hidden"
+                  onClick={() => setSelectedLeadId(null)}
+                />
+                <LeadDetailsPanel 
+                  leadDetails={leadDetails}
+                  setSelectedLeadId={setSelectedLeadId}
+                  summaryExpanded={summaryExpanded}
+                  setSummaryExpanded={setSummaryExpanded}
+                  setIsFollowUpModalOpen={setIsFollowUpModalOpen}
+                  getSourceDisplay={getSourceDisplay}
+                />
+              </>
             )}
           </div>
         </div>

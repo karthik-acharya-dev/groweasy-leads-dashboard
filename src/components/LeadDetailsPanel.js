@@ -15,7 +15,7 @@ export default function LeadDetailsPanel({
   if (!leadDetails) return null;
 
   return (
-    <div className="w-[430px] shrink-0 sticky top-0 bg-white rounded-[24px] shadow-[0_4px_24px_-8px_rgba(0,0,0,0.06)] border border-gray-100 flex flex-col h-[calc(100vh-140px)] overflow-hidden z-10">
+    <div className="fixed inset-y-0 right-0 z-50 w-full sm:w-[430px] h-full xl:h-[calc(100vh-140px)] xl:sticky xl:top-0 bg-white xl:rounded-[24px] shadow-[0_4px_24px_-8px_rgba(0,0,0,0.1)] border-l xl:border border-gray-150 xl:border-gray-100 flex flex-col overflow-hidden transition-all duration-300">
       {/* Header section */}
       <div className="p-6 pb-4 bg-white shrink-0">
         <div className="flex items-start justify-between">
